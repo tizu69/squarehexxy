@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "squarehexxy",
+	"version": "${version}",
+	"name": "Square Hexxy",
+	"description": "Hex Casting, but it's not a hexagon",
+	"authors": ["Ruby"],
+	"contact": {
+		"sources": "https://g.tizu.dev/squarehexxy"
+	},
+	"license": "The JSON License",
+	"icon": "assets/squarehexxy/icon.png",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "squarehexxy.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"minecraft": "~1.20.1",
+		"hexcasting": "*"
+	},
+	"suggests": {}
+}
